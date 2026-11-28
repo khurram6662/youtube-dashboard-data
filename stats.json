@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:48:30+05:00",
+  "generated_at": "2026-11-29T00:48:21+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1090,
-      "total_views": 1435748,
+      "total_views": 1436559,
       "latest_video": {
         "title": "Er meldet sich KRANK — und der Chef erwischt ihn im SUPERMARKT?! 😂 | Büro-Comedy",
-        "views": 3,
+        "views": 4,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=e5Uqa0l7AS0"
       },
@@ -47,18 +47,18 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 3 views — far below the top-5 average (55.4K)"
+        "Latest video only 4 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 408,
-      "total_views": 1277395,
+      "subscribers": 409,
+      "total_views": 1279952,
       "latest_video": {
         "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
-        "views": 789,
+        "views": 1205,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=2iuFwD72GNw"
       },
@@ -79,14 +79,14 @@
           "url": "https://www.youtube.com/shorts/CTQjzcy6dvw"
         },
         {
+          "title": "Takis Zombie + Baja Blast JUICE?! 🧟",
+          "views": 18000,
+          "url": "https://www.youtube.com/shorts/ma7hPBEXh28"
+        },
+        {
           "title": "I Froze CHEETOS in ICE ❄️ Then Poured BAJA BLAST on It! | Snack Drinks Ep.4",
           "views": 17000,
           "url": "https://www.youtube.com/shorts/Cr1CH4lAhJQ"
-        },
-        {
-          "title": "Takis Zombie + Baja Blast JUICE?! 🧟",
-          "views": 16000,
-          "url": "https://www.youtube.com/shorts/ma7hPBEXh28"
         }
       ],
       "strengths": [
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "408 subs — 592 short of the 1,000 YPP target",
-        "Latest video only 789 views — far below the top-5 average (200K)",
+        "409 subs — 591 short of the 1,000 YPP target",
+        "Latest video only 1.2K views — far below the top-5 average (201K)",
         "Views depend on one video — 71% of all views"
       ]
     },
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 3698,
+      "total_views": 3726,
       "latest_video": {
         "title": "That Drawer Under Your Oven Is NOT for Storage?! 😱 | Fact Blast #36",
-        "views": 48,
+        "views": 57,
         "upload_date": "2026-11-27",
         "url": "https://www.youtube.com/watch?v=CCy9RVZweZ4"
       },
@@ -146,12 +146,11 @@
         }
       ],
       "strengths": [
-        "Active — new video uploaded yesterday"
+        "Active — new video 2 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
-        "Only 3.7K total views so far",
-        "Latest video only 48 views — far below the top-5 average (556)"
+        "Only 3.7K total views so far"
       ]
     },
     {
