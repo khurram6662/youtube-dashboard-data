@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T02:48:25+05:00",
+  "generated_at": "2026-11-29T04:48:34+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1090,
-      "total_views": 1436890,
+      "total_views": 1437159,
       "latest_video": {
         "title": "Er meldet sich KRANK — und der Chef erwischt ihn im SUPERMARKT?! 😂 | Büro-Comedy",
-        "views": 5,
+        "views": 36,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=e5Uqa0l7AS0"
       },
@@ -47,18 +47,18 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 5 views — far below the top-5 average (55.4K)"
+        "Latest video only 36 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 408,
-      "total_views": 1281191,
+      "subscribers": 409,
+      "total_views": 1283745,
       "latest_video": {
         "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
-        "views": 1308,
+        "views": 1370,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=2iuFwD72GNw"
       },
@@ -70,7 +70,7 @@
         },
         {
           "title": "Takis BLUE HEAT Ramen?! 🔥 Blue Noodles ASMR",
-          "views": 36000,
+          "views": 37000,
           "url": "https://www.youtube.com/shorts/Ae4KAurWnGY"
         },
         {
@@ -80,7 +80,7 @@
         },
         {
           "title": "Takis Zombie + Baja Blast JUICE?! 🧟",
-          "views": 19000,
+          "views": 20000,
           "url": "https://www.youtube.com/shorts/ma7hPBEXh28"
         },
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "408 subs — 592 short of the 1,000 YPP target",
-        "Latest video only 1.3K views — far below the top-5 average (201K)",
+        "409 subs — 591 short of the 1,000 YPP target",
+        "Latest video only 1.4K views — far below the top-5 average (201K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -110,13 +110,13 @@
       "name": "FactBlast",
       "handle": "@FactsGoBlast",
       "status": "ok",
-      "subscribers": 80,
-      "total_views": 3751,
+      "subscribers": 79,
+      "total_views": 3776,
       "latest_video": {
-        "title": "That Drawer Under Your Oven Is NOT for Storage?! 😱 | Fact Blast #36",
-        "views": 57,
-        "upload_date": "2026-11-27",
-        "url": "https://www.youtube.com/watch?v=CCy9RVZweZ4"
+        "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
+        "views": 1,
+        "upload_date": "2026-11-28",
+        "url": "https://www.youtube.com/watch?v=_pLFMe85vis"
       },
       "top_videos": [
         {
@@ -146,11 +146,12 @@
         }
       ],
       "strengths": [
-        "Active — new video 2 days ago"
+        "Active — new video uploaded yesterday"
       ],
       "weaknesses": [
-        "Tiny audience — only 80 subscribers",
-        "Only 3.8K total views so far"
+        "Tiny audience — only 79 subscribers",
+        "Only 3.8K total views so far",
+        "Latest video only 1 view — far below the top-5 average (556)"
       ]
     },
     {
