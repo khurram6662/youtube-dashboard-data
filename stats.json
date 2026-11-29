@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:50:30+05:00",
+  "generated_at": "2026-11-29T18:48:46+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1100,
-      "total_views": 1440625,
+      "total_views": 1442123,
       "latest_video": {
         "title": "Er trug DEINE Unterhose?! 😂",
-        "views": 1152,
+        "views": 1778,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=0V_IreVjnNA"
       },
@@ -47,20 +47,20 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 1.2K views — far below the top-5 average (55.4K)"
+        "Latest video only 1.8K views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 408,
-      "total_views": 1285716,
+      "subscribers": 409,
+      "total_views": 1285760,
       "latest_video": {
-        "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
-        "views": 1667,
-        "upload_date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=2iuFwD72GNw"
+        "title": "I Opened Pulparindo Gomitas 🔥 Chili Tamarind Rings | ASMR",
+        "views": 15,
+        "upload_date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=4GncEBSUbQo"
       },
       "top_videos": [
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "408 subs — 592 short of the 1,000 YPP target",
-        "Latest video only 1.7K views — far below the top-5 average (202K)",
+        "409 subs — 591 short of the 1,000 YPP target",
+        "Latest video only 15 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
