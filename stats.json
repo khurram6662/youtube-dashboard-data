@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T20:48:35+05:00",
+  "generated_at": "2026-11-29T22:48:48+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1100,
-      "total_views": 1445470,
+      "subscribers": 1110,
+      "total_views": 1451343,
       "latest_video": {
         "title": "Damals hatte ich keine Kopfschmerzen! 😂",
-        "views": 377,
+        "views": 804,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=VFpZviqsrV4"
       },
@@ -42,25 +42,25 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,100 subs",
+        "YPP subscriber target met — 1,110 subs",
         "Over 1M total views (1.45M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 377 views — far below the top-5 average (55.4K)"
+        "Latest video only 804 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 410,
-      "total_views": 1286759,
+      "subscribers": 411,
+      "total_views": 1288537,
       "latest_video": {
-        "title": "50 States, 50 Snacks! 🇺🇸 Which State Wins? | ASMR",
-        "views": 2,
+        "title": "Doritos EXTREME Spicy Ramen + CHEESE?! 😱🧀 | ASMR",
+        "views": 315,
         "upload_date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=OZbynqL1NF0"
+        "url": "https://www.youtube.com/watch?v=-p1RpuFOUiI"
       },
       "top_videos": [
         {
@@ -80,7 +80,7 @@
         },
         {
           "title": "Takis Zombie + Baja Blast JUICE?! 🧟",
-          "views": 21000,
+          "views": 22000,
           "url": "https://www.youtube.com/shorts/ma7hPBEXh28"
         },
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "410 subs — 590 short of the 1,000 YPP target",
-        "Latest video only 2 views — far below the top-5 average (202K)",
+        "411 subs — 589 short of the 1,000 YPP target",
+        "Latest video only 315 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -111,7 +111,7 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3907,
+      "total_views": 3908,
       "latest_video": {
         "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
         "views": 109,
