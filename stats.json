@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:48:48+05:00",
+  "generated_at": "2026-11-30T00:48:34+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1110,
-      "total_views": 1451343,
+      "total_views": 1459459,
       "latest_video": {
         "title": "Damals hatte ich keine Kopfschmerzen! 😂",
-        "views": 804,
+        "views": 1164,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=VFpZviqsrV4"
       },
@@ -43,11 +43,11 @@
       ],
       "strengths": [
         "YPP subscriber target met — 1,110 subs",
-        "Over 1M total views (1.45M)",
+        "Over 1M total views (1.46M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 804 views — far below the top-5 average (55.4K)"
+        "Latest video only 1.2K views — far below the top-5 average (55.4K)"
       ]
     },
     {
@@ -55,12 +55,12 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 411,
-      "total_views": 1288537,
+      "total_views": 1288888,
       "latest_video": {
-        "title": "Doritos EXTREME Spicy Ramen + CHEESE?! 😱🧀 | ASMR",
-        "views": 315,
+        "title": "50 States, 50 Snacks! 🇺🇸 Which State Wins? | ASMR",
+        "views": 2,
         "upload_date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=-p1RpuFOUiI"
+        "url": "https://www.youtube.com/watch?v=OZbynqL1NF0"
       },
       "top_videos": [
         {
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "411 subs — 589 short of the 1,000 YPP target",
-        "Latest video only 315 views — far below the top-5 average (202K)",
+        "Latest video only 2 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3908,
+      "total_views": 3905,
       "latest_video": {
         "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
-        "views": 109,
+        "views": 108,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=_pLFMe85vis"
       },
@@ -146,7 +146,7 @@
         }
       ],
       "strengths": [
-        "Active — new video uploaded yesterday"
+        "Active — new video 2 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 79 subscribers",
