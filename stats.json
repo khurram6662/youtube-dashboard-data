@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T06:50:47+05:00",
+  "generated_at": "2026-11-29T08:48:35+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1090,
-      "total_views": 1438019,
+      "total_views": 1438222,
       "latest_video": {
         "title": "Er meldet sich KRANK — und der Chef erwischt ihn im SUPERMARKT?! 😂 | Büro-Comedy",
-        "views": 36,
+        "views": 76,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=e5Uqa0l7AS0"
       },
@@ -47,18 +47,18 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 36 views — far below the top-5 average (55.4K)"
+        "Latest video only 76 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 408,
-      "total_views": 1283773,
+      "subscribers": 407,
+      "total_views": 1285005,
       "latest_video": {
         "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
-        "views": 1396,
+        "views": 1463,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=2iuFwD72GNw"
       },
@@ -80,7 +80,7 @@
         },
         {
           "title": "Takis Zombie + Baja Blast JUICE?! 🧟",
-          "views": 20000,
+          "views": 21000,
           "url": "https://www.youtube.com/shorts/ma7hPBEXh28"
         },
         {
@@ -90,13 +90,13 @@
         }
       ],
       "strengths": [
-        "Over 1M total views (1.28M)",
+        "Over 1M total views (1.29M)",
         "Breakout video — 903K views",
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "408 subs — 592 short of the 1,000 YPP target",
-        "Latest video only 1.4K views — far below the top-5 average (201K)",
+        "407 subs — 593 short of the 1,000 YPP target",
+        "Latest video only 1.5K views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3785,
+      "total_views": 3876,
       "latest_video": {
         "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
-        "views": 82,
+        "views": 92,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=_pLFMe85vis"
       },
@@ -150,7 +150,7 @@
       ],
       "weaknesses": [
         "Tiny audience — only 79 subscribers",
-        "Only 3.8K total views so far"
+        "Only 3.9K total views so far"
       ]
     },
     {
