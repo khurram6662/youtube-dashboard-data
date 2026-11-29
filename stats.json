@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T12:48:32+05:00",
+  "generated_at": "2026-11-29T14:48:31+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,12 +7,12 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1090,
-      "total_views": 1438247,
+      "total_views": 1439105,
       "latest_video": {
-        "title": "Er meldet sich KRANK — und der Chef erwischt ihn im SUPERMARKT?! 😂 | Büro-Comedy",
-        "views": 81,
-        "upload_date": "2026-11-28",
-        "url": "https://www.youtube.com/watch?v=e5Uqa0l7AS0"
+        "title": "Er trug DEINE Unterhose?! 😂",
+        "views": 519,
+        "upload_date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=0V_IreVjnNA"
       },
       "top_videos": [
         {
@@ -47,15 +47,15 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 81 views — far below the top-5 average (55.4K)"
+        "Latest video only 519 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 407,
-      "total_views": 1285449,
+      "subscribers": 408,
+      "total_views": 1285452,
       "latest_video": {
         "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
         "views": 1575,
@@ -95,7 +95,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "407 subs — 593 short of the 1,000 YPP target",
+        "408 subs — 592 short of the 1,000 YPP target",
         "Latest video only 1.6K views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
