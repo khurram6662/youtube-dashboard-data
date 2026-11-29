@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T04:48:34+05:00",
+  "generated_at": "2026-11-29T06:50:47+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,7 +7,7 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1090,
-      "total_views": 1437159,
+      "total_views": 1438019,
       "latest_video": {
         "title": "Er meldet sich KRANK — und der Chef erwischt ihn im SUPERMARKT?! 😂 | Büro-Comedy",
         "views": 36,
@@ -54,11 +54,11 @@
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 409,
-      "total_views": 1283745,
+      "subscribers": 408,
+      "total_views": 1283773,
       "latest_video": {
         "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
-        "views": 1370,
+        "views": 1396,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=2iuFwD72GNw"
       },
@@ -95,7 +95,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "409 subs — 591 short of the 1,000 YPP target",
+        "408 subs — 592 short of the 1,000 YPP target",
         "Latest video only 1.4K views — far below the top-5 average (201K)",
         "Views depend on one video — 70% of all views"
       ]
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3776,
+      "total_views": 3785,
       "latest_video": {
         "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
-        "views": 1,
+        "views": 82,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=_pLFMe85vis"
       },
@@ -150,8 +150,7 @@
       ],
       "weaknesses": [
         "Tiny audience — only 79 subscribers",
-        "Only 3.8K total views so far",
-        "Latest video only 1 view — far below the top-5 average (556)"
+        "Only 3.8K total views so far"
       ]
     },
     {
