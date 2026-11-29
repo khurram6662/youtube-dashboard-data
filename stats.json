@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-29T14:48:31+05:00",
+  "generated_at": "2026-11-29T16:50:30+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1090,
-      "total_views": 1439105,
+      "subscribers": 1100,
+      "total_views": 1440625,
       "latest_video": {
         "title": "Er trug DEINE Unterhose?! 😂",
-        "views": 519,
+        "views": 1152,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=0V_IreVjnNA"
       },
@@ -42,12 +42,12 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,090 subs",
+        "YPP subscriber target met — 1,100 subs",
         "Over 1M total views (1.44M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 519 views — far below the top-5 average (55.4K)"
+        "Latest video only 1.2K views — far below the top-5 average (55.4K)"
       ]
     },
     {
@@ -55,10 +55,10 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 408,
-      "total_views": 1285452,
+      "total_views": 1285716,
       "latest_video": {
         "title": "BLUE CHICKEN?! 😱 I Fried Chicken in Blue Takis | ASMR",
-        "views": 1575,
+        "views": 1667,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=2iuFwD72GNw"
       },
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "408 subs — 592 short of the 1,000 YPP target",
-        "Latest video only 1.6K views — far below the top-5 average (202K)",
+        "Latest video only 1.7K views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -111,7 +111,7 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3904,
+      "total_views": 3907,
       "latest_video": {
         "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
         "views": 109,
