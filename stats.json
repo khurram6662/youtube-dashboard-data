@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T00:48:34+05:00",
+  "generated_at": "2026-11-30T02:48:38+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1110,
-      "total_views": 1459459,
+      "subscribers": 1120,
+      "total_views": 1470001,
       "latest_video": {
         "title": "Damals hatte ich keine Kopfschmerzen! 😂",
-        "views": 1164,
+        "views": 1483,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=VFpZviqsrV4"
       },
@@ -42,20 +42,20 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,110 subs",
-        "Over 1M total views (1.46M)",
+        "YPP subscriber target met — 1,120 subs",
+        "Over 1M total views (1.47M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 1.2K views — far below the top-5 average (55.4K)"
+        "Latest video only 1.5K views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 411,
-      "total_views": 1288888,
+      "subscribers": 413,
+      "total_views": 1290338,
       "latest_video": {
         "title": "50 States, 50 Snacks! 🇺🇸 Which State Wins? | ASMR",
         "views": 2,
@@ -70,7 +70,7 @@
         },
         {
           "title": "Takis BLUE HEAT Ramen?! 🔥 Blue Noodles ASMR",
-          "views": 37000,
+          "views": 38000,
           "url": "https://www.youtube.com/shorts/Ae4KAurWnGY"
         },
         {
@@ -95,7 +95,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "411 subs — 589 short of the 1,000 YPP target",
+        "413 subs — 587 short of the 1,000 YPP target",
         "Latest video only 2 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3905,
+      "total_views": 3906,
       "latest_video": {
         "title": "That Grape in Your Microwave Makes PLASMA?! 😱 | Fact Blast #37",
-        "views": 108,
+        "views": 109,
         "upload_date": "2026-11-28",
         "url": "https://www.youtube.com/watch?v=_pLFMe85vis"
       },
