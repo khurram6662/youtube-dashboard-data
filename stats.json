@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:48:31+05:00",
+  "generated_at": "2026-11-30T16:48:39+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1130,
-      "total_views": 1484939,
+      "total_views": 1485380,
       "latest_video": {
         "title": "Nur wegen der Kinder bei ihm geblieben! 😂",
-        "views": 42,
+        "views": 179,
         "upload_date": "2026-11-30",
         "url": "https://www.youtube.com/watch?v=bw-rQA3bhXw"
       },
@@ -43,21 +43,21 @@
       ],
       "strengths": [
         "YPP subscriber target met — 1,130 subs",
-        "Over 1M total views (1.48M)",
+        "Over 1M total views (1.49M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 42 views — far below the top-5 average (55.4K)"
+        "Latest video only 179 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 413,
-      "total_views": 1291572,
+      "subscribers": 415,
+      "total_views": 1291707,
       "latest_video": {
-        "title": "ASMR 50 Snacks From 50 States! 🇺🇸 Unwrapping & Crunching Every State's Favourite Snack",
+        "title": "ASMR No Talking: 50 Snacks From 50 States! 🇺🇸 Which State Wins? | Crunchy Mukbang",
         "views": 2,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=OZbynqL1NF0"
@@ -95,7 +95,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "413 subs — 587 short of the 1,000 YPP target",
+        "415 subs — 585 short of the 1,000 YPP target",
         "Latest video only 2 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
@@ -111,7 +111,7 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3939,
+      "total_views": 3941,
       "latest_video": {
         "title": "That Hole in Your Spaghetti Spoon Measures DINNER?! 😱 | Fact Blast #38",
         "views": 33,
