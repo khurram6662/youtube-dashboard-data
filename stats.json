@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:48:41+05:00",
+  "generated_at": "2026-12-01T00:48:32+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1130,
-      "total_views": 1489017,
+      "total_views": 1489586,
       "latest_video": {
         "title": "Sie hat gebettelt… und bekam EINE GURKE?! 🥒😂",
-        "views": 75,
+        "views": 136,
         "upload_date": "2026-11-30",
         "url": "https://www.youtube.com/watch?v=GZG2DSpxHY0"
       },
@@ -47,7 +47,7 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 75 views — far below the top-5 average (55.4K)"
+        "Latest video only 136 views — far below the top-5 average (55.4K)"
       ]
     },
     {
@@ -55,10 +55,10 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 416,
-      "total_views": 1292742,
+      "total_views": 1293232,
       "latest_video": {
         "title": "I Made Cheetos MOZZARELLA STICKS?! 😱🧀 | ASMR",
-        "views": 775,
+        "views": 1130,
         "upload_date": "2026-11-30",
         "url": "https://www.youtube.com/watch?v=dugMCHxMTvQ"
       },
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "416 subs — 584 short of the 1,000 YPP target",
-        "Latest video only 775 views — far below the top-5 average (202K)",
+        "Latest video only 1.1K views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -114,7 +114,7 @@
       "total_views": 3961,
       "latest_video": {
         "title": "That Hole in Your Spaghetti Spoon Measures DINNER?! 😱 | Fact Blast #38",
-        "views": 62,
+        "views": 69,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=tna46IwL2lE"
       },
@@ -146,7 +146,7 @@
         }
       ],
       "strengths": [
-        "Active — new video uploaded yesterday"
+        "Active — new video 2 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 79 subscribers",
