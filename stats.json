@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T00:48:32+05:00",
+  "generated_at": "2026-12-01T02:48:37+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1130,
-      "total_views": 1489586,
+      "total_views": 1490039,
       "latest_video": {
         "title": "Sie hat gebettelt… und bekam EINE GURKE?! 🥒😂",
-        "views": 136,
+        "views": 124,
         "upload_date": "2026-11-30",
         "url": "https://www.youtube.com/watch?v=GZG2DSpxHY0"
       },
@@ -47,20 +47,20 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 136 views — far below the top-5 average (55.4K)"
+        "Latest video only 124 views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 416,
-      "total_views": 1293232,
+      "subscribers": 417,
+      "total_views": 1293464,
       "latest_video": {
-        "title": "I Made Cheetos MOZZARELLA STICKS?! 😱🧀 | ASMR",
-        "views": 1130,
+        "title": "A Purple Monster Ate Nerds Gummy Clusters?! 😱🌈 | ASMR",
+        "views": 45,
         "upload_date": "2026-11-30",
-        "url": "https://www.youtube.com/watch?v=dugMCHxMTvQ"
+        "url": "https://www.youtube.com/watch?v=qtz4BHqAFtA"
       },
       "top_videos": [
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "416 subs — 584 short of the 1,000 YPP target",
-        "Latest video only 1.1K views — far below the top-5 average (202K)",
+        "417 subs — 583 short of the 1,000 YPP target",
+        "Latest video only 45 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3961,
+      "total_views": 3979,
       "latest_video": {
         "title": "That Hole in Your Spaghetti Spoon Measures DINNER?! 😱 | Fact Blast #38",
-        "views": 69,
+        "views": 72,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=tna46IwL2lE"
       },
