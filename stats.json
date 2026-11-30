@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-11-30T04:48:41+05:00",
+  "generated_at": "2026-11-30T06:48:32+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1120,
-      "total_views": 1480443,
+      "subscribers": 1130,
+      "total_views": 1483066,
       "latest_video": {
         "title": "Damals hatte ich keine Kopfschmerzen! 😂",
-        "views": 1813,
+        "views": 2011,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=VFpZviqsrV4"
       },
@@ -42,12 +42,12 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,120 subs",
+        "YPP subscriber target met — 1,130 subs",
         "Over 1M total views (1.48M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 1.8K views — far below the top-5 average (55.4K)"
+        "Latest video only 2K views — far below the top-5 average (55.4K)"
       ]
     },
     {
@@ -55,7 +55,7 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 413,
-      "total_views": 1290844,
+      "total_views": 1290975,
       "latest_video": {
         "title": "50 States, 50 Snacks! 🇺🇸 Which State Wins? | ASMR",
         "views": 2,
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 79,
-      "total_views": 3926,
+      "total_views": 3925,
       "latest_video": {
         "title": "That Hole in Your Spaghetti Spoon Measures DINNER?! 😱 | Fact Blast #38",
-        "views": 20,
+        "views": 29,
         "upload_date": "2026-11-29",
         "url": "https://www.youtube.com/watch?v=tna46IwL2lE"
       },
@@ -151,7 +151,7 @@
       "weaknesses": [
         "Tiny audience — only 79 subscribers",
         "Only 3.9K total views so far",
-        "Latest video only 20 views — far below the top-5 average (556)"
+        "Latest video only 29 views — far below the top-5 average (556)"
       ]
     },
     {
