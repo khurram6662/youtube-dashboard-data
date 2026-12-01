@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-01T20:48:38+05:00",
+  "generated_at": "2026-12-01T22:48:40+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1140,
-      "total_views": 1500352,
+      "subscribers": 1150,
+      "total_views": 1502982,
       "latest_video": {
         "title": "Schlaftabletten… aber für seine FRAU?! 😂",
-        "views": 382,
+        "views": 1052,
         "upload_date": "2026-12-01",
         "url": "https://www.youtube.com/watch?v=OhlyfRdKN7A"
       },
@@ -42,25 +42,25 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,140 subs",
+        "YPP subscriber target met — 1,150 subs",
         "Over 1M total views (1.5M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 382 views — far below the top-5 average (55.4K)"
+        "Latest video only 1.1K views — far below the top-5 average (55.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 417,
-      "total_views": 1295556,
+      "subscribers": 419,
+      "total_views": 1296314,
       "latest_video": {
-        "title": "Doritos Dinamita + PRIME Ice Pop?! 😱🔥 | ASMR",
-        "views": 2,
+        "title": "I Cooked Buldak in BAJA BLAST?! 😱🔥 | ASMR",
+        "views": 745,
         "upload_date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=SDVOrMdjI8U"
+        "url": "https://www.youtube.com/watch?v=KQ0dU32sbjU"
       },
       "top_videos": [
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "417 subs — 583 short of the 1,000 YPP target",
-        "Latest video only 2 views — far below the top-5 average (202K)",
+        "419 subs — 581 short of the 1,000 YPP target",
+        "Latest video only 745 views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
     },
@@ -110,11 +110,11 @@
       "name": "FactBlast",
       "handle": "@FactsGoBlast",
       "status": "ok",
-      "subscribers": 79,
-      "total_views": 4269,
+      "subscribers": 80,
+      "total_views": 4390,
       "latest_video": {
         "title": "That Tiny Hole in Your Soda Can Has a SECRET Job?! 😱 | Fact Blast #39",
-        "views": 331,
+        "views": 389,
         "upload_date": "2026-11-30",
         "url": "https://www.youtube.com/watch?v=4470LYOaFnU"
       },
@@ -130,6 +130,11 @@
           "url": "https://www.youtube.com/shorts/yGSTPJFrMZA"
         },
         {
+          "title": "That Tiny Hole in Your Soda Can Has a SECRET Job?! 😱 | Fact Blast #39",
+          "views": 389,
+          "url": "https://www.youtube.com/shorts/4470LYOaFnU"
+        },
+        {
           "title": "Your Elevator Button Does NOTHING?! 😱 | Fact Blast #25",
           "views": 353,
           "url": "https://www.youtube.com/shorts/KOVcNXj0siM"
@@ -138,19 +143,14 @@
           "title": "That Tiny Arrow on Your Dashboard SAVES You?! 😱 | Fact Blast #33",
           "views": 349,
           "url": "https://www.youtube.com/shorts/EkmJkx-ljQE"
-        },
-        {
-          "title": "The Hole in Your Pen Cap Can SAVE Your Life?! 🖊️ | Fact Blast #28",
-          "views": 326,
-          "url": "https://www.youtube.com/shorts/nz80J1riels"
         }
       ],
       "strengths": [
         "Active — new video uploaded yesterday"
       ],
       "weaknesses": [
-        "Tiny audience — only 79 subscribers",
-        "Only 4.3K total views so far"
+        "Tiny audience — only 80 subscribers",
+        "Only 4.4K total views so far"
       ]
     },
     {
