@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:48:24+05:00",
+  "generated_at": "2026-12-02T08:48:25+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1160,
-      "total_views": 1556201,
+      "total_views": 1557405,
       "latest_video": {
         "title": "Schlaftabletten… aber für seine FRAU?! 😂",
-        "views": 2553,
+        "views": 2634,
         "upload_date": "2026-12-01",
         "url": "https://www.youtube.com/watch?v=OhlyfRdKN7A"
       },
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 60000,
+          "views": 61000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -47,18 +47,18 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 2.6K views — far below the top-5 average (59.6K)"
+        "Latest video only 2.6K views — far below the top-5 average (59.8K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 418,
-      "total_views": 1298445,
+      "subscribers": 419,
+      "total_views": 1298468,
       "latest_video": {
         "title": "I Cooked Buldak in BAJA BLAST?! 😱🔥 | ASMR",
-        "views": 1129,
+        "views": 1135,
         "upload_date": "2026-12-01",
         "url": "https://www.youtube.com/watch?v=KQ0dU32sbjU"
       },
@@ -95,7 +95,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "418 subs — 582 short of the 1,000 YPP target",
+        "419 subs — 581 short of the 1,000 YPP target",
         "Latest video only 1.1K views — far below the top-5 average (202K)",
         "Views depend on one video — 70% of all views"
       ]
@@ -110,7 +110,7 @@
       "name": "FactBlast",
       "handle": "@FactsGoBlast",
       "status": "ok",
-      "subscribers": 81,
+      "subscribers": 80,
       "total_views": 4549,
       "latest_video": {
         "title": "Best vs Worst Fruits — #1 Can Poison You?! 😱 | Fact Blast #40",
@@ -149,7 +149,7 @@
         "Active — new video uploaded yesterday"
       ],
       "weaknesses": [
-        "Tiny audience — only 81 subscribers",
+        "Tiny audience — only 80 subscribers",
         "Only 4.5K total views so far",
         "Latest video only 0 views — far below the top-5 average (592)"
       ]
