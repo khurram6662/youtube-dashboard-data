@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:48:25+05:00",
+  "generated_at": "2026-12-02T12:48:47+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1160,
-      "total_views": 1557706,
+      "total_views": 1558908,
       "latest_video": {
         "title": "Schlaftabletten… aber für seine FRAU?! 😂",
-        "views": 2749,
+        "views": 2825,
         "upload_date": "2026-12-01",
         "url": "https://www.youtube.com/watch?v=OhlyfRdKN7A"
       },
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 61000,
+          "views": 62000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -47,7 +47,7 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 2.7K views — far below the top-5 average (59.8K)"
+        "Latest video only 2.8K views — far below the top-5 average (60K)"
       ]
     },
     {
@@ -55,7 +55,7 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 419,
-      "total_views": 1298700,
+      "total_views": 1298719,
       "latest_video": {
         "title": "I Cooked Buldak in BAJA BLAST?! 😱🔥 | ASMR",
         "views": 1192,
@@ -111,12 +111,12 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 4558,
+      "total_views": 4565,
       "latest_video": {
-        "title": "Best vs Worst Fruits — #1 Can Poison You?! 😱 | Fact Blast #40",
-        "views": 0,
-        "upload_date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=PNpmaF45g0o"
+        "title": "That Tiny Hole in Your Soda Can Has a SECRET Job?! 😱 | Fact Blast #39",
+        "views": 518,
+        "upload_date": "2026-11-30",
+        "url": "https://www.youtube.com/watch?v=4470LYOaFnU"
       },
       "top_videos": [
         {
@@ -131,7 +131,7 @@
         },
         {
           "title": "That Tiny Hole in Your Soda Can Has a SECRET Job?! 😱 | Fact Blast #39",
-          "views": 512,
+          "views": 518,
           "url": "https://www.youtube.com/shorts/4470LYOaFnU"
         },
         {
@@ -146,12 +146,11 @@
         }
       ],
       "strengths": [
-        "Active — new video uploaded yesterday"
+        "Active — new video 2 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
-        "Only 4.6K total views so far",
-        "Latest video only 0 views — far below the top-5 average (593)"
+        "Only 4.6K total views so far"
       ]
     },
     {
