@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:49:08+05:00",
+  "generated_at": "2026-12-03T22:48:42+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1170,
-      "total_views": 1593928,
+      "total_views": 1596499,
       "latest_video": {
         "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
-        "views": 624,
+        "views": 2327,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
       },
@@ -43,11 +43,11 @@
       ],
       "strengths": [
         "YPP subscriber target met — 1,170 subs",
-        "Over 1M total views (1.59M)",
+        "Over 1M total views (1.6M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 624 views — far below the top-5 average (64.8K)"
+        "Latest video only 2.3K views — far below the top-5 average (64.8K)"
       ]
     },
     {
@@ -55,10 +55,10 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 429,
-      "total_views": 1308588,
+      "total_views": 1309440,
       "latest_video": {
         "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
-        "views": 0,
+        "views": 40,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
       },
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "429 subs — 571 short of the 1,000 YPP target",
-        "Latest video only 0 views — far below the top-5 average (202K)",
+        "Latest video only 40 views — far below the top-5 average (202K)",
         "Views depend on one video — 69% of all views"
       ]
     },
@@ -113,10 +113,10 @@
       "subscribers": 80,
       "total_views": 4724,
       "latest_video": {
-        "title": "10 Everyday Objects With Secret Functions",
-        "views": 12,
-        "upload_date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
+        "title": "Best vs Worst Fruits — #1 Can Poison You?! 😱 | Fact Blast #40",
+        "views": 1,
+        "upload_date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=PNpmaF45g0o"
       },
       "top_videos": [
         {
@@ -146,12 +146,12 @@
         }
       ],
       "strengths": [
-        "Active — new video uploaded yesterday"
+        "Active — new video 2 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 12 views — far below the top-5 average (623)"
+        "Latest video only 1 view — far below the top-5 average (623)"
       ]
     },
     {
