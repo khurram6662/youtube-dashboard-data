@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:48:59+05:00",
+  "generated_at": "2026-12-03T20:49:08+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,12 +7,12 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1170,
-      "total_views": 1591333,
+      "total_views": 1593928,
       "latest_video": {
-        "title": "Schatz, ich rede mit einem hübschen Jungen… 😏 Wer?!",
-        "views": 378,
+        "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
+        "views": 624,
         "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=xR9-UpsyOWM"
+        "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
       },
       "top_videos": [
         {
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 85000,
+          "views": 86000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -47,20 +47,20 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 378 views — far below the top-5 average (64.6K)"
+        "Latest video only 624 views — far below the top-5 average (64.8K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 426,
-      "total_views": 1307658,
+      "subscribers": 429,
+      "total_views": 1308588,
       "latest_video": {
-        "title": "1950s Cheetos Pour & Crunch?! 😱 Vintage ASMR",
-        "views": 1,
+        "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
+        "views": 0,
         "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=HlyCDRtdZVg"
+        "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
       },
       "top_videos": [
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "426 subs — 574 short of the 1,000 YPP target",
-        "Latest video only 1 view — far below the top-5 average (202K)",
+        "429 subs — 571 short of the 1,000 YPP target",
+        "Latest video only 0 views — far below the top-5 average (202K)",
         "Views depend on one video — 69% of all views"
       ]
     },
@@ -114,7 +114,7 @@
       "total_views": 4724,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
-        "views": 11,
+        "views": 12,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
       },
@@ -151,7 +151,7 @@
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 11 views — far below the top-5 average (623)"
+        "Latest video only 12 views — far below the top-5 average (623)"
       ]
     },
     {
