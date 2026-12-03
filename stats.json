@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T00:49:15+05:00",
+  "generated_at": "2026-12-04T02:50:11+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1170,
-      "total_views": 1599648,
+      "subscribers": 1190,
+      "total_views": 1603121,
       "latest_video": {
         "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
-        "views": 2684,
+        "views": 4572,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
       },
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 88000,
+          "views": 89000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -42,12 +42,12 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,170 subs",
+        "YPP subscriber target met — 1,190 subs",
         "Over 1M total views (1.6M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 2.7K views — far below the top-5 average (65.2K)"
+        "Latest video only 4.6K views — far below the top-5 average (65.4K)"
       ]
     },
     {
@@ -55,10 +55,10 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 430,
-      "total_views": 1310594,
+      "total_views": 1311162,
       "latest_video": {
         "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
-        "views": 88,
+        "views": 93,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
       },
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "430 subs — 570 short of the 1,000 YPP target",
-        "Latest video only 88 views — far below the top-5 average (202K)",
+        "Latest video only 93 views — far below the top-5 average (202K)",
         "Views depend on one video — 69% of all views"
       ]
     },
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 4726,
+      "total_views": 4729,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
-        "views": 16,
+        "views": 17,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
       },
@@ -151,7 +151,7 @@
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 16 views — far below the top-5 average (623)"
+        "Latest video only 17 views — far below the top-5 average (623)"
       ]
     },
     {
