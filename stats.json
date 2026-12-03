@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-03T10:48:53+05:00",
+  "generated_at": "2026-12-03T12:48:32+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1160,
-      "total_views": 1587645,
+      "subscribers": 1170,
+      "total_views": 1587647,
       "latest_video": {
         "title": "Wenn die Nachbarin abhaut… 😅",
-        "views": 4714,
+        "views": 4689,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=NeMavqrwlWk"
       },
@@ -42,7 +42,7 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,160 subs",
+        "YPP subscriber target met — 1,170 subs",
         "Over 1M total views (1.59M)",
         "Breakout video — 108K views"
       ],
@@ -55,10 +55,10 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 426,
-      "total_views": 1304991,
+      "total_views": 1305631,
       "latest_video": {
         "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-        "views": 5116,
+        "views": 5724,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=hJgxcFntt4w"
       },
@@ -90,13 +90,13 @@
         }
       ],
       "strengths": [
-        "Over 1M total views (1.3M)",
+        "Over 1M total views (1.31M)",
         "Breakout video — 903K views",
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
         "426 subs — 574 short of the 1,000 YPP target",
-        "Latest video only 5.1K views — far below the top-5 average (202K)",
+        "Latest video only 5.7K views — far below the top-5 average (202K)",
         "Views depend on one video — 69% of all views"
       ]
     },
@@ -111,10 +111,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 4714,
+      "total_views": 4721,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
-        "views": 1,
+        "views": 3,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
       },
@@ -151,7 +151,7 @@
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 1 view — far below the top-5 average (623)"
+        "Latest video only 3 views — far below the top-5 average (623)"
       ]
     },
     {
