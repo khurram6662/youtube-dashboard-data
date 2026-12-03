@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:49:04+05:00",
+  "generated_at": "2026-12-03T16:48:33+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1170,
-      "total_views": 1588967,
+      "total_views": 1589731,
       "latest_video": {
         "title": "Schatz, ich rede mit einem hübschen Jungen… 😏 Wer?!",
-        "views": 122,
+        "views": 378,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=xR9-UpsyOWM"
       },
@@ -47,7 +47,7 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 122 views — far below the top-5 average (64.4K)"
+        "Latest video only 378 views — far below the top-5 average (64.4K)"
       ]
     },
     {
@@ -55,10 +55,10 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 426,
-      "total_views": 1306333,
+      "total_views": 1307248,
       "latest_video": {
         "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-        "views": 6422,
+        "views": 7357,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=hJgxcFntt4w"
       },
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "426 subs — 574 short of the 1,000 YPP target",
-        "Latest video only 6.4K views — far below the top-5 average (202K)",
+        "Latest video only 7.4K views — far below the top-5 average (202K)",
         "Views depend on one video — 69% of all views"
       ]
     },
