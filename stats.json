@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T16:48:33+05:00",
+  "generated_at": "2026-12-03T18:48:59+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,7 +7,7 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1170,
-      "total_views": 1589731,
+      "total_views": 1591333,
       "latest_video": {
         "title": "Schatz, ich rede mit einem hübschen Jungen… 😏 Wer?!",
         "views": 378,
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 84000,
+          "views": 85000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -47,7 +47,7 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 378 views — far below the top-5 average (64.4K)"
+        "Latest video only 378 views — far below the top-5 average (64.6K)"
       ]
     },
     {
@@ -55,12 +55,12 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 426,
-      "total_views": 1307248,
+      "total_views": 1307658,
       "latest_video": {
-        "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-        "views": 7357,
-        "upload_date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=hJgxcFntt4w"
+        "title": "1950s Cheetos Pour & Crunch?! 😱 Vintage ASMR",
+        "views": 1,
+        "upload_date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=HlyCDRtdZVg"
       },
       "top_videos": [
         {
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "426 subs — 574 short of the 1,000 YPP target",
-        "Latest video only 7.4K views — far below the top-5 average (202K)",
+        "Latest video only 1 view — far below the top-5 average (202K)",
         "Views depend on one video — 69% of all views"
       ]
     },
@@ -111,7 +111,7 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 4721,
+      "total_views": 4724,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
         "views": 11,
