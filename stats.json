@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:49:14+05:00",
+  "generated_at": "2026-12-04T14:48:47+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,12 +7,12 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1190,
-      "total_views": 1619082,
+      "total_views": 1619677,
       "latest_video": {
-        "title": "Schatz, ich rede mit einem hübschen Jungen… 😏 Wer?!",
-        "views": 972,
+        "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
+        "views": 14557,
         "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=xR9-UpsyOWM"
+        "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
       },
       "top_videos": [
         {
@@ -46,19 +46,17 @@
         "Over 1M total views (1.62M)",
         "Breakout video — 108K views"
       ],
-      "weaknesses": [
-        "Latest video only 972 views — far below the top-5 average (66.2K)"
-      ]
+      "weaknesses": []
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 433,
-      "total_views": 1322763,
+      "total_views": 1324934,
       "latest_video": {
         "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
-        "views": 269,
+        "views": 319,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
       },
@@ -79,14 +77,14 @@
           "url": "https://www.youtube.com/shorts/CTQjzcy6dvw"
         },
         {
+          "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
+          "views": 23000,
+          "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
+        },
+        {
           "title": "Takis Zombie + Baja Blast JUICE?! 🧟",
           "views": 22000,
           "url": "https://www.youtube.com/shorts/ma7hPBEXh28"
-        },
-        {
-          "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-          "views": 21000,
-          "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
         }
       ],
       "strengths": [
@@ -96,7 +94,7 @@
       ],
       "weaknesses": [
         "433 subs — 567 short of the 1,000 YPP target",
-        "Latest video only 269 views — far below the top-5 average (203K)",
+        "Latest video only 319 views — far below the top-5 average (203K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -110,7 +108,7 @@
       "name": "FactBlast",
       "handle": "@FactsGoBlast",
       "status": "ok",
-      "subscribers": 80,
+      "subscribers": null,
       "total_views": 4736,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
@@ -149,7 +147,6 @@
         "Active — new video 2 days ago"
       ],
       "weaknesses": [
-        "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
         "Latest video only 21 views — far below the top-5 average (623)"
       ]
