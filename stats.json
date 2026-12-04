@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:51:44+05:00",
+  "generated_at": "2026-12-04T10:51:12+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1190,
-      "total_views": 1615389,
+      "total_views": 1616782,
       "latest_video": {
         "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
-        "views": 12963,
+        "views": 13839,
         "upload_date": "2026-12-03",
         "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
       },
@@ -52,13 +52,13 @@
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 431,
-      "total_views": 1318536,
+      "subscribers": 433,
+      "total_views": 1319699,
       "latest_video": {
-        "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
-        "views": 202,
-        "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
+        "title": "50 Snacks From 50 States! 🇺🇸 Which State Wins? | ASMR Crunchy Mukbang",
+        "views": 50,
+        "upload_date": "2026-11-29",
+        "url": "https://www.youtube.com/watch?v=OZbynqL1NF0"
       },
       "top_videos": [
         {
@@ -83,7 +83,7 @@
         },
         {
           "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-          "views": 17000,
+          "views": 18000,
           "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
         }
       ],
@@ -93,8 +93,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "431 subs — 569 short of the 1,000 YPP target",
-        "Latest video only 202 views — far below the top-5 average (202K)",
+        "433 subs — 567 short of the 1,000 YPP target",
+        "Latest video only 50 views — far below the top-5 average (202K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -109,7 +109,7 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 4735,
+      "total_views": 4736,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
         "views": 21,
@@ -147,10 +147,10 @@
         "Active — new video 2 days ago"
       ],
       "weaknesses": [
-        "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
         "Latest video only 21 views — far below the top-5 average (623)"
-      ]
+      ],
+      "note": "Subscribers carried forward from 2026-12-04 08:51 run; YouTube did not expose channel_follower_count this run."
     },
     {
       "name": "ADHA SACH",
