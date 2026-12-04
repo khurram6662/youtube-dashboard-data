@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-04T20:48:50+05:00",
+  "generated_at": "2026-12-04T22:53:12+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": null,
-      "total_views": 1627266,
+      "subscribers": 1220,
+      "total_views": 1634608,
       "latest_video": {
-        "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
-        "views": 4662,
+        "title": "Mein Opa wurde 200 Jahre alt! – Sein Geheimnis? 😂",
+        "views": 246,
         "upload_date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=Zqif5Ix8AaU"
+        "url": "https://www.youtube.com/watch?v=d2aGMNWx-H8"
       },
       "top_videos": [
         {
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 93000,
+          "views": 94000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -42,12 +42,12 @@
         }
       ],
       "strengths": [
+        "YPP subscriber target met — 1,220 subs",
         "Over 1M total views (1.63M)",
-        "Breakout video — 108K views",
-        "Deep catalogue — 5 videos over 10K views"
+        "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 4.7K views — far below the top-5 average (66.2K)"
+        "Latest video only 246 views — far below the top-5 average (66.4K)"
       ]
     },
     {
@@ -55,12 +55,12 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 433,
-      "total_views": 1326995,
+      "total_views": 1326939,
       "latest_video": {
-        "title": "Agua de Jamaica + Sabritas Crunch?! 😱🌺 | ASMR",
-        "views": 1,
+        "title": "Doritos DYNAMITE Drink?! 🧨 FULL VERSION | ASMR",
+        "views": 24,
         "upload_date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=8Ov2wniY4p8"
+        "url": "https://www.youtube.com/watch?v=cOfom68S7aU"
       },
       "top_videos": [
         {
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "433 subs — 567 short of the 1,000 YPP target",
-        "Latest video only 1 view — far below the top-5 average (204K)",
+        "Latest video only 24 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -110,7 +110,7 @@
       "name": "FactBlast",
       "handle": "@FactsGoBlast",
       "status": "ok",
-      "subscribers": 80,
+      "subscribers": null,
       "total_views": 4741,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
@@ -149,7 +149,6 @@
         "Active — new video 2 days ago"
       ],
       "weaknesses": [
-        "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
         "Latest video only 24 views — far below the top-5 average (623)"
       ]
