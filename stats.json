@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-05T00:48:57+05:00",
+  "generated_at": "2026-12-05T02:49:29+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1220,
-      "total_views": 1659538,
+      "subscribers": 1230,
+      "total_views": 1702141,
       "latest_video": {
         "title": "Mein Opa wurde 200 Jahre alt! – Sein Geheimnis? 😂",
-        "views": 257,
+        "views": 429,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=d2aGMNWx-H8"
       },
@@ -22,8 +22,13 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 94000,
+          "views": 95000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
+        },
+        {
+          "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
+          "views": 70000,
+          "url": "https://www.youtube.com/shorts/Zqif5Ix8AaU"
         },
         {
           "title": "Er Beschuldigt Seine Frau… Dann Fragt Er Nach Dem Besen! 😂 #shorts",
@@ -34,20 +39,15 @@
           "title": "Vor Gericht wegen Tempo – diese eine Ausrede rettet ihn sofort! 😂⚖️",
           "views": 42000,
           "url": "https://www.youtube.com/shorts/1hoywg91iPQ"
-        },
-        {
-          "title": "Sie schreit ihn an — seine Antwort zerstört sie! 📰😂",
-          "views": 39000,
-          "url": "https://www.youtube.com/shorts/Oz9fztQoF44"
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,220 subs",
-        "Over 1M total views (1.66M)",
+        "YPP subscriber target met — 1,230 subs",
+        "Over 1M total views (1.7M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 257 views — far below the top-5 average (66.4K)"
+        "Latest video only 429 views — far below the top-5 average (72.8K)"
       ]
     },
     {
@@ -55,12 +55,12 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 434,
-      "total_views": 1327970,
+      "total_views": 1329180,
       "latest_video": {
-        "title": "Doritos DYNAMITE Drink?! 🧨 FULL VERSION | ASMR",
-        "views": 45,
+        "title": "Agua de Jamaica + Sabritas Crunch?! 😱🌺 | ASMR",
+        "views": 4,
         "upload_date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=cOfom68S7aU"
+        "url": "https://www.youtube.com/watch?v=8Ov2wniY4p8"
       },
       "top_videos": [
         {
@@ -80,7 +80,7 @@
         },
         {
           "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-          "views": 26000,
+          "views": 27000,
           "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
         },
         {
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "434 subs — 566 short of the 1,000 YPP target",
-        "Latest video only 45 views — far below the top-5 average (204K)",
+        "Latest video only 4 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -111,12 +111,12 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": 80,
-      "total_views": 4741,
+      "total_views": 4742,
       "latest_video": {
-        "title": "10 Everyday Objects With Secret Functions",
-        "views": 24,
-        "upload_date": "2026-12-02",
-        "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
+        "title": "Best vs Worst Fruits — #1 Can Poison You?! 😱 | Fact Blast #40",
+        "views": 3,
+        "upload_date": "2026-12-01",
+        "url": "https://www.youtube.com/watch?v=PNpmaF45g0o"
       },
       "top_videos": [
         {
@@ -146,12 +146,12 @@
         }
       ],
       "strengths": [
-        "Active — new video 3 days ago"
+        "Active — new video 4 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 24 views — far below the top-5 average (623)"
+        "Latest video only 3 views — far below the top-5 average (623)"
       ]
     },
     {
