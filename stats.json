@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:53:12+05:00",
+  "generated_at": "2026-12-05T00:48:57+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1220,
-      "total_views": 1634608,
+      "total_views": 1659538,
       "latest_video": {
         "title": "Mein Opa wurde 200 Jahre alt! – Sein Geheimnis? 😂",
-        "views": 246,
+        "views": 257,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=d2aGMNWx-H8"
       },
@@ -43,22 +43,22 @@
       ],
       "strengths": [
         "YPP subscriber target met — 1,220 subs",
-        "Over 1M total views (1.63M)",
+        "Over 1M total views (1.66M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 246 views — far below the top-5 average (66.4K)"
+        "Latest video only 257 views — far below the top-5 average (66.4K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 433,
-      "total_views": 1326939,
+      "subscribers": 434,
+      "total_views": 1327970,
       "latest_video": {
         "title": "Doritos DYNAMITE Drink?! 🧨 FULL VERSION | ASMR",
-        "views": 24,
+        "views": 45,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=cOfom68S7aU"
       },
@@ -80,7 +80,7 @@
         },
         {
           "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-          "views": 25000,
+          "views": 26000,
           "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
         },
         {
@@ -95,8 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "433 subs — 567 short of the 1,000 YPP target",
-        "Latest video only 24 views — far below the top-5 average (204K)",
+        "434 subs — 566 short of the 1,000 YPP target",
+        "Latest video only 45 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -110,7 +110,7 @@
       "name": "FactBlast",
       "handle": "@FactsGoBlast",
       "status": "ok",
-      "subscribers": null,
+      "subscribers": 80,
       "total_views": 4741,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
@@ -146,9 +146,10 @@
         }
       ],
       "strengths": [
-        "Active — new video 2 days ago"
+        "Active — new video 3 days ago"
       ],
       "weaknesses": [
+        "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
         "Latest video only 24 views — far below the top-5 average (623)"
       ]
