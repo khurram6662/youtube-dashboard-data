@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-04T18:49:00+05:00",
+  "generated_at": "2026-12-04T20:48:50+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
       "name": "Ein Leben, Ein Moment",
       "handle": "@EinLebenEinMoment",
       "status": "ok",
-      "subscribers": 1200,
-      "total_views": 1624558,
+      "subscribers": null,
+      "total_views": 1627266,
       "latest_video": {
         "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
-        "views": 4283,
+        "views": 4662,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=Zqif5Ix8AaU"
       },
@@ -42,25 +42,25 @@
         }
       ],
       "strengths": [
-        "YPP subscriber target met — 1,200 subs",
-        "Over 1M total views (1.62M)",
-        "Breakout video — 108K views"
+        "Over 1M total views (1.63M)",
+        "Breakout video — 108K views",
+        "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "Latest video only 4.3K views — far below the top-5 average (66.2K)"
+        "Latest video only 4.7K views — far below the top-5 average (66.2K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": null,
-      "total_views": 1326993,
+      "subscribers": 433,
+      "total_views": 1326995,
       "latest_video": {
-        "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
-        "views": 352,
-        "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
+        "title": "Agua de Jamaica + Sabritas Crunch?! 😱🌺 | ASMR",
+        "views": 1,
+        "upload_date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=8Ov2wniY4p8"
       },
       "top_videos": [
         {
@@ -95,7 +95,8 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "Latest video only 352 views — far below the top-5 average (204K)",
+        "433 subs — 567 short of the 1,000 YPP target",
+        "Latest video only 1 view — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
