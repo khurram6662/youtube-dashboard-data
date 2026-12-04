@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:51:12+05:00",
+  "generated_at": "2026-12-04T12:49:14+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,12 +7,12 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1190,
-      "total_views": 1616782,
+      "total_views": 1619082,
       "latest_video": {
-        "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
-        "views": 13839,
+        "title": "Schatz, ich rede mit einem hübschen Jungen… 😏 Wer?!",
+        "views": 972,
         "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
+        "url": "https://www.youtube.com/watch?v=xR9-UpsyOWM"
       },
       "top_videos": [
         {
@@ -22,7 +22,7 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 92000,
+          "views": 93000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
@@ -46,19 +46,21 @@
         "Over 1M total views (1.62M)",
         "Breakout video — 108K views"
       ],
-      "weaknesses": []
+      "weaknesses": [
+        "Latest video only 972 views — far below the top-5 average (66.2K)"
+      ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 433,
-      "total_views": 1319699,
+      "total_views": 1322763,
       "latest_video": {
-        "title": "50 Snacks From 50 States! 🇺🇸 Which State Wins? | ASMR Crunchy Mukbang",
-        "views": 50,
-        "upload_date": "2026-11-29",
-        "url": "https://www.youtube.com/watch?v=OZbynqL1NF0"
+        "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
+        "views": 269,
+        "upload_date": "2026-12-03",
+        "url": "https://www.youtube.com/watch?v=gXBXG32l2t0"
       },
       "top_videos": [
         {
@@ -83,7 +85,7 @@
         },
         {
           "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-          "views": 18000,
+          "views": 21000,
           "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
         }
       ],
@@ -94,7 +96,7 @@
       ],
       "weaknesses": [
         "433 subs — 567 short of the 1,000 YPP target",
-        "Latest video only 50 views — far below the top-5 average (202K)",
+        "Latest video only 269 views — far below the top-5 average (203K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -147,10 +149,10 @@
         "Active — new video 2 days ago"
       ],
       "weaknesses": [
+        "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
         "Latest video only 21 views — far below the top-5 average (623)"
-      ],
-      "note": "Subscribers carried forward from 2026-12-04 08:51 run; YouTube did not expose channel_follower_count this run."
+      ]
     },
     {
       "name": "ADHA SACH",
