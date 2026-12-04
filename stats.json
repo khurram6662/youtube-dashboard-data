@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:48:47+05:00",
+  "generated_at": "2026-12-04T16:48:46+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,12 +7,12 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1190,
-      "total_views": 1619677,
+      "total_views": 1621752,
       "latest_video": {
-        "title": "Ninja-Technik zum Aufwecken! 😂 Sie schläft immer noch!",
-        "views": 14557,
-        "upload_date": "2026-12-03",
-        "url": "https://www.youtube.com/watch?v=FGbIMv3Oq1A"
+        "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
+        "views": 1417,
+        "upload_date": "2026-12-04",
+        "url": "https://www.youtube.com/watch?v=Zqif5Ix8AaU"
       },
       "top_videos": [
         {
@@ -46,14 +46,16 @@
         "Over 1M total views (1.62M)",
         "Breakout video — 108K views"
       ],
-      "weaknesses": []
+      "weaknesses": [
+        "Latest video only 1.4K views — far below the top-5 average (66.2K)"
+      ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 433,
-      "total_views": 1324934,
+      "subscribers": null,
+      "total_views": 1325944,
       "latest_video": {
         "title": "1950s Takis Zombie Pour?! 🧟 Vintage Crunch ASMR",
         "views": 319,
@@ -78,7 +80,7 @@
         },
         {
           "title": "I Put BLUE Takis on Mac & Cheese?! 😱💙🧀 | ASMR",
-          "views": 23000,
+          "views": 24000,
           "url": "https://www.youtube.com/shorts/hJgxcFntt4w"
         },
         {
@@ -88,13 +90,12 @@
         }
       ],
       "strengths": [
-        "Over 1M total views (1.32M)",
+        "Over 1M total views (1.33M)",
         "Breakout video — 903K views",
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "433 subs — 567 short of the 1,000 YPP target",
-        "Latest video only 319 views — far below the top-5 average (203K)",
+        "Latest video only 319 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -109,10 +110,10 @@
       "handle": "@FactsGoBlast",
       "status": "ok",
       "subscribers": null,
-      "total_views": 4736,
+      "total_views": 4741,
       "latest_video": {
         "title": "10 Everyday Objects With Secret Functions",
-        "views": 21,
+        "views": 24,
         "upload_date": "2026-12-02",
         "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
       },
@@ -148,7 +149,7 @@
       ],
       "weaknesses": [
         "Only 4.7K total views so far",
-        "Latest video only 21 views — far below the top-5 average (623)"
+        "Latest video only 24 views — far below the top-5 average (623)"
       ]
     },
     {
