@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T02:49:29+05:00",
+  "generated_at": "2026-12-05T04:48:52+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1230,
-      "total_views": 1702141,
+      "total_views": 1713650,
       "latest_video": {
         "title": "Mein Opa wurde 200 Jahre alt! – Sein Geheimnis? 😂",
-        "views": 429,
+        "views": 453,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=d2aGMNWx-H8"
       },
@@ -22,12 +22,12 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 95000,
+          "views": 96000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
           "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
-          "views": 70000,
+          "views": 79000,
           "url": "https://www.youtube.com/shorts/Zqif5Ix8AaU"
         },
         {
@@ -43,11 +43,11 @@
       ],
       "strengths": [
         "YPP subscriber target met — 1,230 subs",
-        "Over 1M total views (1.7M)",
+        "Over 1M total views (1.71M)",
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 429 views — far below the top-5 average (72.8K)"
+        "Latest video only 453 views — far below the top-5 average (74.8K)"
       ]
     },
     {
@@ -55,12 +55,12 @@
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 434,
-      "total_views": 1329180,
+      "total_views": 1329386,
       "latest_video": {
-        "title": "Agua de Jamaica + Sabritas Crunch?! 😱🌺 | ASMR",
-        "views": 4,
+        "title": "Doritos DYNAMITE Drink?! 🧨 FULL VERSION | ASMR",
+        "views": 61,
         "upload_date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=8Ov2wniY4p8"
+        "url": "https://www.youtube.com/watch?v=cOfom68S7aU"
       },
       "top_videos": [
         {
@@ -96,7 +96,7 @@
       ],
       "weaknesses": [
         "434 subs — 566 short of the 1,000 YPP target",
-        "Latest video only 4 views — far below the top-5 average (204K)",
+        "Latest video only 61 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
