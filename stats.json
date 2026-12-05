@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:50:58+05:00",
+  "generated_at": "2026-12-05T10:48:43+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,10 +7,10 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1230,
-      "total_views": 1719792,
+      "total_views": 1720794,
       "latest_video": {
         "title": "Mein Opa wurde 200 Jahre alt! – Sein Geheimnis? 😂",
-        "views": 461,
+        "views": 467,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=d2aGMNWx-H8"
       },
@@ -27,7 +27,7 @@
         },
         {
           "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
-          "views": 84000,
+          "views": 85000,
           "url": "https://www.youtube.com/shorts/Zqif5Ix8AaU"
         },
         {
@@ -47,15 +47,15 @@
         "Breakout video — 108K views"
       ],
       "weaknesses": [
-        "Latest video only 461 views — far below the top-5 average (76K)"
+        "Latest video only 467 views — far below the top-5 average (76.2K)"
       ]
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
-      "subscribers": 435,
-      "total_views": 1329625,
+      "subscribers": 436,
+      "total_views": 1329649,
       "latest_video": {
         "title": "Doritos DYNAMITE Drink?! 🧨 FULL VERSION | ASMR",
         "views": 66,
@@ -95,7 +95,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "435 subs — 565 short of the 1,000 YPP target",
+        "436 subs — 564 short of the 1,000 YPP target",
         "Latest video only 66 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
@@ -113,10 +113,10 @@
       "subscribers": 80,
       "total_views": 4742,
       "latest_video": {
-        "title": "Best vs Worst Fruits — #1 Can Poison You?! 😱 | Fact Blast #40",
-        "views": 3,
-        "upload_date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=PNpmaF45g0o"
+        "title": "10 Everyday Objects With Secret Functions",
+        "views": 24,
+        "upload_date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
       },
       "top_videos": [
         {
@@ -146,12 +146,12 @@
         }
       ],
       "strengths": [
-        "Active — new video 4 days ago"
+        "Active — new video 3 days ago"
       ],
       "weaknesses": [
         "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 3 views — far below the top-5 average (623)"
+        "Latest video only 24 views — far below the top-5 average (623)"
       ]
     },
     {
