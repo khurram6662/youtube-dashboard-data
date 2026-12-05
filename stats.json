@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T04:48:52+05:00",
+  "generated_at": "2026-12-05T06:52:15+05:00",
   "generated_at_timezone": "Asia/Karachi",
   "channels": [
     {
@@ -7,12 +7,12 @@
       "handle": "@EinLebenEinMoment",
       "status": "ok",
       "subscribers": 1230,
-      "total_views": 1713650,
+      "total_views": 1718792,
       "latest_video": {
-        "title": "Mein Opa wurde 200 Jahre alt! – Sein Geheimnis? 😂",
-        "views": 453,
+        "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
+        "views": 83590,
         "upload_date": "2026-12-04",
-        "url": "https://www.youtube.com/watch?v=d2aGMNWx-H8"
+        "url": "https://www.youtube.com/watch?v=Zqif5Ix8AaU"
       },
       "top_videos": [
         {
@@ -22,12 +22,12 @@
         },
         {
           "title": "Warum starrt er JEDEN Morgen die Praxis an?! 😂",
-          "views": 96000,
+          "views": 97000,
           "url": "https://www.youtube.com/shorts/cj8PDSljgqU"
         },
         {
           "title": "Das Kleid aus IHREM Schrank! 😂 Nichts anzuziehen?!",
-          "views": 79000,
+          "views": 83000,
           "url": "https://www.youtube.com/shorts/Zqif5Ix8AaU"
         },
         {
@@ -43,22 +43,20 @@
       ],
       "strengths": [
         "YPP subscriber target met — 1,230 subs",
-        "Over 1M total views (1.71M)",
+        "Over 1M total views (1.72M)",
         "Breakout video — 108K views"
       ],
-      "weaknesses": [
-        "Latest video only 453 views — far below the top-5 average (74.8K)"
-      ]
+      "weaknesses": []
     },
     {
       "name": "Unwrapology",
       "handle": "@Unwrapology",
       "status": "ok",
       "subscribers": 434,
-      "total_views": 1329386,
+      "total_views": 1329545,
       "latest_video": {
         "title": "Doritos DYNAMITE Drink?! 🧨 FULL VERSION | ASMR",
-        "views": 61,
+        "views": 66,
         "upload_date": "2026-12-04",
         "url": "https://www.youtube.com/watch?v=cOfom68S7aU"
       },
@@ -95,8 +93,7 @@
         "Deep catalogue — 5 videos over 10K views"
       ],
       "weaknesses": [
-        "434 subs — 566 short of the 1,000 YPP target",
-        "Latest video only 61 views — far below the top-5 average (204K)",
+        "Latest video only 66 views — far below the top-5 average (204K)",
         "Views depend on one video — 68% of all views"
       ]
     },
@@ -113,10 +110,10 @@
       "subscribers": 80,
       "total_views": 4742,
       "latest_video": {
-        "title": "Best vs Worst Fruits — #1 Can Poison You?! 😱 | Fact Blast #40",
-        "views": 3,
-        "upload_date": "2026-12-01",
-        "url": "https://www.youtube.com/watch?v=PNpmaF45g0o"
+        "title": "10 Everyday Objects With Secret Functions",
+        "views": 24,
+        "upload_date": "2026-12-02",
+        "url": "https://www.youtube.com/watch?v=ocmDqCdybmg"
       },
       "top_videos": [
         {
@@ -146,12 +143,11 @@
         }
       ],
       "strengths": [
-        "Active — new video 4 days ago"
+        "Active — new video 3 days ago"
       ],
       "weaknesses": [
-        "Tiny audience — only 80 subscribers",
         "Only 4.7K total views so far",
-        "Latest video only 3 views — far below the top-5 average (623)"
+        "Latest video only 24 views — far below the top-5 average (623)"
       ]
     },
     {
